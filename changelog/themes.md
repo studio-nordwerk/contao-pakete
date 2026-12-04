@@ -4,6 +4,16 @@ Seit dem 5. Oktober 2026 reicht eine ZIP je Theme: Du lädst nur dein Theme im C
 
 Hast du die Theme-Basis früher als eigene ZIP hochgeladen, lade sie bei Updates weiterhin zusammen mit dem Theme hoch. Du findest sie unter deinem persönlichen Download-Link mit dem Zusatz `contao-theme-base/latest.zip`. Die Hinweise „Theme-Basis und Theme zusammen hochladen“ in den Abschnitten unten gelten nur für diesen Fall.
 
+## 0.7.2 vom 4. Dezember 2026
+
+**Verbessert**
+- Lesbar bei jeder Farbe: Die Theme-Basis leitet aus deiner Akzentfarbe eine Schriftfarbe ab, die auf allen Flächen der Seite den Kontrast nach WCAG 2.2 AA hält (4,5:1), auch beim Überfahren mit der Maus. Das betrifft zum Beispiel Rahmen-Buttons wie „In den Warenkorb“. Dunkle Flächen wie Kopf, Fuß und Bänder bekommen eigene Werte. Änderst du die Textfarbe oder rückst eine Fläche näher an die Schrift, rechnet das Theme Nebentext, Feldrahmen und Fokusring so nach, dass sie lesbar bleiben. Das Theme-Formular lehnt deshalb keine Farbe ab. Auch alle 19 Stile halten jetzt beim Nebentext auf Kacheln 4,5:1, vorher lagen 14 darunter.
+- Hofladen: Hinter dem Text im Hero liegt ein dunkler Verlauf, sodass er auf jedem Foto lesbar bleibt, auch auf hellem Himmel. Fokusring, Handschrift-Grün und Nebentext sind etwas dunkler, und die Kontakt-Box bleibt bei jeder Akzentfarbe lesbar.
+- Studio: Eingabefelder haben einen sichtbaren Rahmen und beim Anklicken oder mit der Tab-Taste einen deutlichen Fokus. Nebentext ist etwas dunkler. Mit der Terminbuchung 0.2.0 sind auch die Ruhetage im Kalender gut lesbar.
+- Demos: Shop- und Hofladen-Demo legen Schlagwörter an und zeigen den Filter an der Produktliste. Die Seminar-Demo zeigt Seminar-Kategorien mit Filter auf der Terminseite. Das braucht Mini-Shop 0.7.3 bzw. Seminare 0.4.2, mit älteren Versionen importiert die Demo wie bisher.
+
+**Nach dem Update:** Lade dein Theme 0.7.2 im Contao Manager hoch, die Theme-Basis 0.7.2 holt der Manager selbst. Für das Hofladen-Theme lädst du am besten das Shop-Theme 0.7.2 im selben Durchgang hoch. Aktualisiere Mini-Shop (0.7.3), Seminare (0.4.2) und Widerrufsbutton (1.2.3) gleich mit, dann sind auch deren Buttons und Felder angepasst. Eine Datenbankänderung gibt es nicht. Danach den Prod-Cache leeren. Deine Farben und Einstellungen bleiben, wie sie sind.
+
 ## 0.7.1 vom 16. November 2026
 
 **Neu**

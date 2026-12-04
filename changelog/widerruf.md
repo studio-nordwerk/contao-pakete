@@ -2,6 +2,13 @@
 
 Der Widerrufsbutton (`nordwerk/contao-withdrawal-bundle`) ist Open Source (MIT) und wird mit Mini-Shop und Seminaren genutzt. Quellcode: [studio-nordwerk/contao-withdrawal](https://github.com/studio-nordwerk/contao-withdrawal).
 
+## 1.2.3 vom 4. Dezember 2026
+
+**Verbessert**
+- Kontraste: Rahmen-Buttons und Akzentschrift im Widerrufsformular bekommen mit den Themes ab 0.7.2 eine Schriftfarbe, die auf jeder Fläche den Kontrast nach WCAG 2.2 AA hält, auch auf dunklen Flächen. Ohne Theme bleibt die Gestaltung wie bisher. Der Wortlaut von Formular und Mails ändert sich nicht.
+
+**Nach dem Update:** Im Contao Manager den Prod-Cache leeren. Eine Datenbankänderung gibt es nicht. Die Version lässt sich allein oder zusammen mit Mini-Shop und Seminaren hochladen.
+
 ## 1.2.2 vom 11. November 2026
 
 **Verbessert**

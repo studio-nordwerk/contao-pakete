@@ -2,6 +2,28 @@
 
 Jeder Eintrag nennt unter „Templates geändert“ die Templates, die sich mit der Version geändert haben. Hast du eines davon im Template Studio überschrieben, hat deine Fassung Vorrang. Vergleiche sie dann mit dem neuen Original.
 
+## 0.7.3 vom 4. Dezember 2026
+
+**Neu**
+- Online bezahlen mit Mollie: Ist unter „Zahlung einrichten“ Mollie eingerichtet, bietet die Kasse „Online bezahlen (Mollie)“ an, mit den Zahlarten, die Mollie für dich freigeschaltet hat. Bestätigungsseite und Bestellmail nennen die Zahlart. Der Startklar-Check meldet, wenn der Mollie-API-Key fehlt oder nicht zum Testmodus passt. Dafür braucht der Shop das Zahlungspaket 1.3.
+- Filter für Besucher: Unter Inhalte → Schlagwörter legst du Schlagwörter wie „vegan“ oder „plastikfrei“ an und weist sie im Produkt neben den Kategorien zu. An der Produktliste schaltest du „Filter für Besucher anzeigen“ ein. Über der Liste stehen dann Kategorien und Schlagwörter zum Antippen. Es erscheinen nur Filter, die zu Produkten dieser Liste führen, so führt kein Klick ins Leere. Eine Kategorie schließt ihre Unterkategorien ein, mehrere Schlagwörter müssen alle passen. Die Filter sind normale Links: Sie funktionieren ohne JavaScript und lassen sich weitergeben, zum Beispiel `?category=gemuese&tag=vegan`.
+
+**Verbessert**
+- Bestellmail bei Online-Zahlung: Dort steht jetzt „Online-Zahlung mit Stripe“ (bzw. Mollie) statt „Online bezahlt mit Stripe“. Die Mail geht raus, bevor die Zahlung bestätigt ist, und behauptet deshalb keine Zahlung mehr.
+- Kontraste: Rahmen-Buttons wie „In den Warenkorb“ und Links in Akzentfarbe bekommen mit den Themes ab 0.7.2 eine Schriftfarbe, die auf jeder Fläche den Kontrast nach WCAG 2.2 AA hält, auch auf dunklen Flächen. Ohne Theme bleibt die Gestaltung wie bisher.
+
+**Behoben**
+- Warenkorb und Kasse nennen jetzt das Liefergebiet aus den Shop-Einstellungen. Bisher stand dort weiter „Liefergebiet: Deutschland.“, auch wenn ein eigenes Gebiet eingetragen war.
+- Startet die Online-Zahlung nicht, weil der Anbieter nicht antwortet oder den Schlüssel ablehnt, zeigt die Kasse die Bestätigung mit der Bestellung als offen statt einer Fehlerseite.
+- Liegt Contao in einem Unterverzeichnis, führt die Rückkehr von der Online-Zahlung jetzt auf die richtige Adresse.
+- Der Shop nimmt jetzt Bestellungen an, wenn die Widerrufsfunktion in einer Elementgruppe liegt. Bisher fand der Startklar-Check das Element dort nicht und meldete „Widerrufsfunktion: Inhaltselement auf einer veröffentlichten Seite einrichten“. Er zählt das Element jetzt auch in verschachtelten Gruppen, solange es und alle Gruppen darüber sichtbar sind.
+
+**Templates geändert:** `_cart`, `_checkout_form`, `_confirmation` und `_product_list`, neu ist `_product_filter`. Hast du eines davon im Template Studio überschrieben, vergleiche deine Fassung mit dem neuen Original, sonst fehlen dort Filter, Liefergebiet oder Mollie.
+
+**Nach dem Update:** Lade die Mini-Shop-ZIP im Contao Manager hoch. Zahlungspaket und Widerrufsbutton aktualisiert der Manager dabei selbst. Hast du sie früher als eigene ZIPs hochgeladen, lade Zahlung 1.3.0 und Widerrufsbutton 1.2.3 im selben Durchgang mit hoch. Mit Shop- oder Hofladen-Theme lädst du am besten das Theme 0.7.2 gleich mit, dann greifen die neuen Kontraste. Danach die Datenbank aktualisieren (eine neue Tabelle für Schlagwörter, je ein neues Feld an Produkt und Inhaltselement) und den Prod-Cache leeren.
+
+**Neue Rechte:** Gruppen, die Kategorien pflegen, bekommen die Schlagwörter einmalig mit denselben Rechten wie bei den Kategorien. Gruppen, die Produkte pflegen, bekommen das Feld „Schlagwörter“ und den Schalter „Filter für Besucher anzeigen“.
+
 ## 0.7.2 vom 27. Oktober 2026
 
 **Neu**
