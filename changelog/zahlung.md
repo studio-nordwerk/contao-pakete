@@ -2,6 +2,15 @@
 
 Zahlung (`nordwerk/contao-payment-bundle`) ist Open Source (MIT) und wird mit Mini-Shop und Seminaren genutzt. Quellcode: [studio-nordwerk/contao-payment](https://github.com/studio-nordwerk/contao-payment).
 
+## 1.3.1 vom 5. Dezember 2026
+
+**Behoben**
+- Offene Erstattungen füllen das Ereignisprotokoll nicht mehr. Bisher schrieb der Abgleich jede Minute einen Eintrag, solange eine Erstattung beim Anbieter noch in Bearbeitung war. Bei Mollie dauert das oft Stunden, und unter „Zahlungen“ waren die übrigen Einträge dann nicht mehr zu sehen. Jetzt entsteht ein Eintrag nur, wenn sich der Stand ändert.
+- Eine abgeschlossene Erstattung kann nicht mehr auf „ausstehend“ zurückfallen, wenn eine ältere Abfrage verspätet ankommt.
+- Die Hilfe zu „Mollie aktiv“ nennt die Zahlarten richtig: Karte, PayPal, SEPA-Überweisung, Apple Pay u. a. Klarna und anderer Kauf auf Rechnung erscheinen nicht, weil Mollie dafür Bestellpositionen und Rechnungsadresse verlangt.
+
+**Nach dem Update:** Im Contao Manager den Prod-Cache leeren. Eine Datenbankänderung gibt es nicht.
+
 ## 1.3.0 vom 20. November 2026
 
 **Neu**
