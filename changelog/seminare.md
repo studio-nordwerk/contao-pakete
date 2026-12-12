@@ -1,5 +1,27 @@
 # Seminare: Was ist neu?
 
+## 0.4.2 vom 12. Dezember 2026
+
+Das Seminarpaket 0.4.2 wird mit einer kommerziellen Lizenz ausgeliefert. Zahlung und Widerrufsbutton stehen unter der MIT-Lizenz. Prüfe vor dem Update die Lizenzdatei im jeweiligen Paket und die Updateberechtigung für deine Installation.
+
+**Neu**
+- Online-Zahlung: In den Seminar-Einstellungen wählst du unter „Zahlungsart“ zwischen „Vorkasse per Überweisung“, „Online-Zahlung“ und „Vorkasse oder Online-Zahlung (Wahl bei der Buchung)“. Online bezahlt wird über die Anbieter unter „Zahlung einrichten“ (Stripe, Mollie). Nach der Buchung geht es direkt zur Zahlung und danach zurück auf die Buchungsseite. Die Anmeldung ist bestätigt, sobald die Zahlung eingegangen ist. Buchungsseite, Buchungsbestätigung und die Mail „Platz frei“ enthalten „Jetzt online bezahlen“. Zahlungserinnerung, GiroCode und Bankdaten auf der Rechnung gibt es nur bei Vorkasse. Ohne Änderung bleibt es bei Vorkasse.
+- Der Startklar-Check verlangt für Online-Zahlung einen eingerichteten Anbieter. Bei reiner Online-Zahlung braucht es keine IBAN mehr.
+- Seminar-Kategorien mit Filter für Besucher: Unter Inhalte → Seminar-Kategorien legst du Kategorien wie „Kochkurse“ oder „Für Firmen“ an und weist sie am Termin zu (Feld „Kategorien“, mehrere möglich). An der Seminarliste schaltest du „Filter für Besucher anzeigen“ ein. Nutzt du Contaos eigene Eventliste, setzt du das Element „Seminar-Filter“ darüber und schaltest am Modul „Seminar-Filter beachten“ ein. Es erscheinen nur Kategorien, die zu Terminen der Liste führen. Die Filter sind normale Links, zum Beispiel `?category=kochkurse`, und funktionieren ohne JavaScript.
+
+**Verbessert**
+- In der Teilnehmerliste bestätigst du nur Vorkasse von Hand. Geht zu einer bereits bestätigten oder stornierten Buchung eine Online-Zahlung ein, erscheint eine Warnung im Protokoll. Prüfe die Buchung und den Eingang beim Anbieter.
+- Buchungsformular: Bei einem Fehler bleiben alle Eingaben erhalten, und der Hinweis steht direkt am betroffenen Feld, auch ohne JavaScript.
+- Kontraste: Rahmen-Buttons und Links in Akzentfarbe bekommen mit dem Seminar-Theme ab 0.7.2 eine an die Hintergrundfarbe angepasste Schriftfarbe. Ohne Theme bleibt die Gestaltung wie bisher.
+
+**Geänderte Templates**
+
+Das Backend-Template `be_seminar_attendees` wurde angepasst. Im Frontend betreffen die Änderungen `seminar/_billing_fields`, `seminar/_booking_form`, `seminar/_confirmation`, `seminar/_review`, `seminar/_voucher_field`, `seminar_booking` und `seminar_event_list`. Neu sind `seminar/_event_filter`, `seminar/_form_error` und `seminar_category_filter`. Hast du eines davon im Template Studio überschrieben, vergleiche deine Fassung mit dem neuen Original, sonst fehlen dort Online-Zahlung, Filter oder die Hinweise am Feld.
+
+**Nach dem Update:** Lade die Seminar-ZIP im Contao Manager hoch. Prüfe, ob der Manager Zahlung ab 1.3.1 und den Widerrufsbutton auflöst. Hast du sie früher als eigene ZIPs hochgeladen, lade Zahlung 1.3.1 und Widerrufsbutton 1.2.3 im selben Durchgang mit hoch. Mit Seminar-Theme lädst du am besten das Seminar-Theme 0.7.2 gleich mit. Danach die Datenbank aktualisieren (eine neue Tabelle für Kategorien, neue Felder an Termin, Inhaltselement, Modul, Anmeldung, Zahlung und Einstellungen) und den Prod-Cache leeren. Für Online-Zahlung unter „Zahlung einrichten“ einen Anbieter einrichten und in den Seminar-Einstellungen die Zahlungsart wählen.
+
+**Neue Rechte:** Gruppen, die die Seminarfelder an Terminen bearbeiten, bekommen einmalig den Menüpunkt „Seminar-Kategorien“ und das Feld „Kategorien“ am Termin. Gruppen, die Seminarlisten einrichten, bekommen den Schalter „Filter für Besucher anzeigen“.
+
 ## 0.4.1 vom 11. November 2026
 
 **Verbessert**

@@ -2,6 +2,37 @@
 
 Jeder Eintrag nennt unter „Templates geändert“ die Templates, die sich mit der Version geändert haben. Hast du eines davon im Template Studio überschrieben, hat deine Fassung Vorrang. Vergleiche sie dann mit dem neuen Original.
 
+## 0.8.0 vom 12. Dezember 2026
+
+Der Mini-Shop 0.8.0 wird mit einer kommerziellen Lizenz ausgeliefert. Zahlung und Widerrufsbutton stehen unter der MIT-Lizenz. Prüfe vor dem Update die Lizenzdatei im jeweiligen Paket und die Updateberechtigung für deine Installation.
+
+**Neu**
+- Produkte mit Varianten lassen sich zum Beispiel in mehreren Größen verkaufen. Für jede Variante kannst du Artikelnummer, Preis, Füllmenge, Bestand und Bild festlegen. Fehlen Preis oder Füllmenge, gelten die Werte des Produkts. Der Shop reserviert den Bestand je Variante und zeigt jede Auswahl als eigene Position im Warenkorb. Die gewählte Variante steht auch in der Bestellung, der Mail und der Rechnung. Die Auswahl funktioniert ohne JavaScript.
+- Online bezahlen mit Mollie: Ist unter „Zahlung einrichten“ Mollie eingerichtet, bietet die Kasse „Online bezahlen (Mollie)“ an, mit den Zahlarten, die Mollie für dich freigeschaltet hat. Bestätigungsseite und Bestellmail nennen die Zahlart. Der Startklar-Check meldet, wenn der Mollie-API-Key fehlt oder nicht zum Testmodus passt. Dafür braucht der Shop das Zahlungspaket ab 1.3.1.
+- Zurück zur Bestellung nach der Online-Zahlung: Nach dem Bezahlen oder Abbrechen bei Stripe oder Mollie landen Kundinnen und Kunden wieder auf ihrer Bestellbestätigung, mit dem aktuellen Status. Bisher endete der Weg auf einer schlichten Seite „Zahlung bestätigt“ ohne Link zurück zum Shop.
+- „Jetzt online bezahlen“ auf der Bestellbestätigung: Wartet eine Bestellung noch auf die Online-Zahlung, etwa weil jemand die Seite des Anbieters verlassen hat oder der Anbieter beim Bestellen nicht erreichbar war, kann der Button eine vorhandene Zahlung fortsetzen. Bleibt der erste Start ungeklärt, prüfe unter „Zahlungen“ und im Anbieterkonto, ob bereits ein Vorgang vorliegt. Ist sie abgebrochen oder abgelaufen, steht dort, dass man sich mit der Bestellnummer melden soll.
+- Filter für Besucher: Unter Inhalte → Schlagwörter legst du Schlagwörter wie „vegan“ oder „plastikfrei“ an und weist sie im Produkt neben den Kategorien zu. An der Produktliste schaltest du „Filter für Besucher anzeigen“ ein. Über der Liste stehen dann Kategorien und Schlagwörter zum Antippen. Es erscheinen nur Filter, die zu Produkten dieser Liste führen, so führt kein Klick ins Leere. Eine Kategorie schließt ihre Unterkategorien ein, mehrere Schlagwörter müssen alle passen. Die Filter sind normale Links: Sie funktionieren ohne JavaScript und lassen sich weitergeben, zum Beispiel `?category=gemuese&tag=vegan`.
+
+**Verbessert**
+- Bestellmail bei Online-Zahlung: Dort steht jetzt „Online-Zahlung mit Stripe“ (bzw. Mollie) statt „Online bezahlt mit Stripe“. Die Mail geht raus, bevor die Zahlung bestätigt ist, und behauptet deshalb keine Zahlung mehr.
+- Kontraste: Rahmen-Buttons wie „In den Warenkorb“ und Links in Akzentfarbe bekommen mit den Themes ab 0.7.2 eine an die Hintergrundfarbe angepasste Schriftfarbe. Prüfe eigene Farbanpassungen in der Vorschau. Ohne Theme bleibt die Gestaltung wie bisher.
+
+**Behoben**
+- Warenkorb und Kasse nennen jetzt das Liefergebiet aus den Shop-Einstellungen. Bisher stand dort weiter „Liefergebiet: Deutschland.“, auch wenn ein eigenes Gebiet eingetragen war.
+- Startet die Online-Zahlung nicht, weil der Anbieter nicht antwortet oder den Schlüssel ablehnt, zeigt die Kasse die Bestätigung mit der Bestellung als offen statt einer Fehlerseite.
+- Liegt Contao in einem Unterverzeichnis, führt die Rückkehr von der Online-Zahlung jetzt auf die richtige Adresse.
+- Der Shop nimmt jetzt Bestellungen an, wenn die Widerrufsfunktion in einer Elementgruppe liegt. Bisher fand der Startklar-Check das Element dort nicht und meldete „Widerrufsfunktion: Inhaltselement auf einer veröffentlichten Seite einrichten“. Er zählt das Element jetzt auch in verschachtelten Gruppen, solange es und alle Gruppen darüber sichtbar sind.
+
+**Geänderte Templates**
+
+Vergleiche eigene Fassungen von `_buy_box`, `_cart`, `_checkout_form`, `_confirmation`, `_gallery`, `_product_card`, `_product_list` und dem Backend-Template `be_mini_shop_orders` mit dem Original. Neu sind `_product_filter` und `_variant_choice`. Prüfe besonders die Auswahl, die Anzeige des Grundpreises und den Rückweg nach der Zahlung.
+
+**Update im Contao Manager**
+
+Sichere Dateien und Datenbank. Wenn du das Shop- oder Hofladen-Theme verwendest, aktualisiere es im selben Durchgang auf 0.7.2. Das Hofladen-Theme benötigt auch das Shop-Theme. Lade den Mini-Shop 0.8.0 hoch und prüfe, ob der Manager Zahlung ab 1.3.1 und den Widerrufsbutton auflöst. Für einzeln hochgeladene ZIPs verwende Zahlung 1.3.1 und Widerrufsbutton 1.2.3. Aktualisiere die Datenbank und leere den Prod-Cache. Neu sind unter anderem die Tabellen für Varianten und Schlagwörter sowie Felder für Produkte, Inhaltselemente und Zahlungen. Prüfe vor dem Wechsel, ob deine übrigen Pakete die Versionsreihe 0.8 zulassen.
+
+**Neue Rechte:** Gruppen, die Kategorien pflegen, bekommen die Schlagwörter einmalig mit denselben Rechten wie bei den Kategorien. Gruppen, die Produkte pflegen, bekommen das Feld „Schlagwörter“ und den Schalter „Filter für Besucher anzeigen“. Prüfe nach der Rechteübernahme, wer Varianten bearbeiten, anlegen und löschen darf.
+
 ## 0.7.2 vom 27. Oktober 2026
 
 **Neu**

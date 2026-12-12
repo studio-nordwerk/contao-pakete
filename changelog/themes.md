@@ -4,6 +4,18 @@ Seit dem 5. Oktober 2026 reicht eine ZIP je Theme: Du lädst nur dein Theme im C
 
 Hast du die Theme-Basis früher als eigene ZIP hochgeladen, lade sie bei Updates weiterhin zusammen mit dem Theme hoch. Du findest sie unter deinem persönlichen Download-Link mit dem Zusatz `contao-theme-base/latest.zip`. Die Hinweise „Theme-Basis und Theme zusammen hochladen“ in den Abschnitten unten gelten nur für diesen Fall.
 
+## 0.7.2 vom 12. Dezember 2026
+
+Die vier Themes werden mit einer kommerziellen Lizenz ausgeliefert. Die Theme-Basis steht unter der MIT-Lizenz. Prüfe vor dem Update die Lizenzdatei im jeweiligen Paket und die Updateberechtigung für deine Installation.
+
+**Verbessert**
+- Die Theme-Basis berechnet die Schriftfarbe für Akzente auf hellen und dunklen Flächen getrennt. Auch Nebentext, Feldrahmen und Fokusring passen sich an. Prüfe eigene Farben und CSS-Anpassungen in der Vorschau.
+- Hofladen: Hinter dem Text im Hero liegt ein dunkler Verlauf, der die Schrift auf hellen Fotos hervorhebt. Fokusring, Handschrift-Grün und Nebentext sind etwas dunkler, und die Kontakt-Box passt ihre Schriftfarbe an.
+- Studio: Eingabefelder haben einen sichtbaren Rahmen und beim Anklicken oder mit der Tab-Taste einen deutlichen Fokus. Nebentext ist etwas dunkler. Mit der Terminbuchung 0.2.0 sind auch die Ruhetage im Kalender gut lesbar.
+- Die Shop- und Hofladen-Demos zeigen mit Mini-Shop 0.8.0 je ein Produkt mit Varianten und einen Filter für Schlagwörter. Die Seminar-Demo zeigt Seminar-Kategorien mit Filter auf der Terminseite. Das braucht Mini-Shop 0.8.0 bzw. Seminare 0.4.2, mit älteren Versionen importiert die Demo wie bisher.
+
+**Nach dem Update:** Lade dein Theme 0.7.2 im Contao Manager hoch, die Theme-Basis 0.7.2 holt der Manager selbst. Für das Hofladen-Theme lädst du am besten das Shop-Theme 0.7.2 im selben Durchgang hoch. Aktualisiere Mini-Shop (0.8.0), Seminare (0.4.2) und Widerrufsbutton (1.2.3) gleich mit, dann sind auch deren Buttons und Felder angepasst. Die Themes selbst benötigen keine Datenbankänderung. Beachte die Datenbankupdates der mitinstallierten Pakete. Danach den Prod-Cache leeren. Deine Farben und Einstellungen bleiben, wie sie sind.
+
 ## 0.7.1 vom 16. November 2026
 
 **Neu**

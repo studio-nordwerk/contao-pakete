@@ -2,6 +2,22 @@
 
 Zahlung (`nordwerk/contao-payment-bundle`) ist Open Source (MIT) und wird mit Mini-Shop und Seminaren genutzt. Quellcode: [studio-nordwerk/contao-payment](https://github.com/studio-nordwerk/contao-payment).
 
+## 1.3.1 vom 12. Dezember 2026
+
+**Online-Zahlungen und Erstattungen**
+
+- Bei einer unterbrochenen Verbindung zu Mollie oder Stripe bleibt der erste Zahlungsversuch gespeichert. Unter „Zahlungen“ erkennst du, wenn die Bestätigung fehlt. Prüfe einen ungeklärten Vorgang beim Anbieter, bevor du erneut kassierst.
+- Meldet der Anbieter eine nachträglich gescheiterte Erstattung mit niedrigerer Gesamtsumme, zeigt das Backend den korrigierten Betrag und sperrt weitere Erstattungen zu dieser Zahlung. Gleiche die Zahlung mit Bestellung und Belegen ab. Bereits ausgestellte Belege bleiben unverändert.
+
+**Behoben**
+- Offene Erstattungen füllen das Ereignisprotokoll nicht mehr. Bisher schrieb der Abgleich jede Minute einen Eintrag, solange eine Erstattung beim Anbieter noch in Bearbeitung war. Bei Mollie dauert das oft Stunden, und unter „Zahlungen“ waren die übrigen Einträge dann nicht mehr zu sehen. Jetzt entsteht ein Eintrag nur, wenn sich der Stand ändert.
+- Eine abgeschlossene Erstattung kann nicht mehr auf „ausstehend“ zurückfallen, wenn eine ältere Abfrage verspätet ankommt.
+- Die Hilfe zu „Mollie aktiv“ nennt die Zahlarten richtig: Karte, PayPal, SEPA-Überweisung, Apple Pay u. a. Klarna und anderer Kauf auf Rechnung erscheinen nicht, weil Mollie dafür Bestellpositionen und Rechnungsadresse verlangt.
+
+**Update im Contao Manager**
+
+Aktualisiere die Datenbank und leere den Prod-Cache. Die Zahlungstabelle erhält zwei neue Felder. Vergleiche eigene Anpassungen von `be_nw_payments` mit dem Original. Eigene Integrationen müssen die Bestelltransaktion abschließen, bevor sie `PaymentService::start()` für Stripe oder Mollie aufrufen.
+
 ## 1.3.0 vom 20. November 2026
 
 **Neu**
