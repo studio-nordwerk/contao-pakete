@@ -1,6 +1,6 @@
 # Seminare: Was ist neu?
 
-## 0.4.2 (Entwurf)
+## 0.4.2 vom 12. Dezember 2026
 
 Das Seminarpaket 0.4.2 wird mit einer kommerziellen Lizenz ausgeliefert. Zahlung und Widerrufsbutton stehen unter der MIT-Lizenz. Prüfe vor dem Update die Lizenzdatei im jeweiligen Paket und die Updateberechtigung für deine Installation.
 

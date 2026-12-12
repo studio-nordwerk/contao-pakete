@@ -2,7 +2,7 @@
 
 Die Terminbuchung (`nordwerk/contao-booking-bundle`) ist Open Source (MIT). Quellcode: [studio-nordwerk/contao-booking-bundle](https://github.com/studio-nordwerk/contao-booking-bundle).
 
-## 0.2.0 (Entwurf)
+## 0.2.0 vom 12. Dezember 2026
 
 Optionale Personen- und Mitarbeiterverwaltung. Ohne zugewiesene Personen bleibt alles wie in 0.1.
 

@@ -2,7 +2,7 @@
 
 Zahlung (`nordwerk/contao-payment-bundle`) ist Open Source (MIT) und wird mit Mini-Shop und Seminaren genutzt. Quellcode: [studio-nordwerk/contao-payment](https://github.com/studio-nordwerk/contao-payment).
 
-## 1.3.1 (Entwurf)
+## 1.3.1 vom 12. Dezember 2026
 
 **Online-Zahlungen und Erstattungen**
 
