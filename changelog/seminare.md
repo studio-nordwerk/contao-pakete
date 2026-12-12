@@ -2,6 +2,8 @@
 
 ## 0.4.2 (Entwurf)
 
+Das Seminarpaket 0.4.2 wird mit einer kommerziellen Lizenz ausgeliefert. Zahlung und Widerrufsbutton stehen unter der MIT-Lizenz. Prüfe vor dem Update die Lizenzdatei im jeweiligen Paket und die Updateberechtigung für deine Installation.
+
 **Neu**
 - Online-Zahlung: In den Seminar-Einstellungen wählst du unter „Zahlungsart“ zwischen „Vorkasse per Überweisung“, „Online-Zahlung“ und „Vorkasse oder Online-Zahlung (Wahl bei der Buchung)“. Online bezahlt wird über die Anbieter unter „Zahlung einrichten“ (Stripe, Mollie). Nach der Buchung geht es direkt zur Zahlung und danach zurück auf die Buchungsseite. Die Anmeldung ist bestätigt, sobald die Zahlung eingegangen ist. Buchungsseite, Buchungsbestätigung und die Mail „Platz frei“ enthalten „Jetzt online bezahlen“. Zahlungserinnerung, GiroCode und Bankdaten auf der Rechnung gibt es nur bei Vorkasse. Ohne Änderung bleibt es bei Vorkasse.
 - Der Startklar-Check verlangt für Online-Zahlung einen eingerichteten Anbieter. Bei reiner Online-Zahlung braucht es keine IBAN mehr.

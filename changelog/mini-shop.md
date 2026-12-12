@@ -4,6 +4,8 @@ Jeder Eintrag nennt unter „Templates geändert“ die Templates, die sich mit 
 
 ## 0.8.0 (Entwurf)
 
+Der Mini-Shop 0.8.0 wird mit einer kommerziellen Lizenz ausgeliefert. Zahlung und Widerrufsbutton stehen unter der MIT-Lizenz. Prüfe vor dem Update die Lizenzdatei im jeweiligen Paket und die Updateberechtigung für deine Installation.
+
 **Neu**
 - Produkte mit Varianten lassen sich zum Beispiel in mehreren Größen verkaufen. Für jede Variante kannst du Artikelnummer, Preis, Füllmenge, Bestand und Bild festlegen. Fehlen Preis oder Füllmenge, gelten die Werte des Produkts. Der Shop reserviert den Bestand je Variante und zeigt jede Auswahl als eigene Position im Warenkorb. Die gewählte Variante steht auch in der Bestellung, der Mail und der Rechnung. Die Auswahl funktioniert ohne JavaScript.
 - Online bezahlen mit Mollie: Ist unter „Zahlung einrichten“ Mollie eingerichtet, bietet die Kasse „Online bezahlen (Mollie)“ an, mit den Zahlarten, die Mollie für dich freigeschaltet hat. Bestätigungsseite und Bestellmail nennen die Zahlart. Der Startklar-Check meldet, wenn der Mollie-API-Key fehlt oder nicht zum Testmodus passt. Dafür braucht der Shop das Zahlungspaket ab 1.3.1.

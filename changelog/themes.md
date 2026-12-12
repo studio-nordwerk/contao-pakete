@@ -6,6 +6,8 @@ Hast du die Theme-Basis früher als eigene ZIP hochgeladen, lade sie bei Updates
 
 ## 0.7.2 (Entwurf)
 
+Die vier Themes werden mit einer kommerziellen Lizenz ausgeliefert. Die Theme-Basis steht unter der MIT-Lizenz. Prüfe vor dem Update die Lizenzdatei im jeweiligen Paket und die Updateberechtigung für deine Installation.
+
 **Verbessert**
 - Die Theme-Basis berechnet die Schriftfarbe für Akzente auf hellen und dunklen Flächen getrennt. Auch Nebentext, Feldrahmen und Fokusring passen sich an. Prüfe eigene Farben und CSS-Anpassungen in der Vorschau.
 - Hofladen: Hinter dem Text im Hero liegt ein dunkler Verlauf, der die Schrift auf hellen Fotos hervorhebt. Fokusring, Handschrift-Grün und Nebentext sind etwas dunkler, und die Kontakt-Box passt ihre Schriftfarbe an.
